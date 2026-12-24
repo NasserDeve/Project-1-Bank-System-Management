@@ -1,0 +1,5 @@
+﻿  Project 1 Bank System Management.cpp
+C:\Users\zxgoo\Desktop\Project-1-Bank-System-Management-master\Project-1-Bank-System-Management-master\Project 1 Bank System Management\Project 1 Bank System Management.cpp(76,35): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+C:\Users\zxgoo\Desktop\Project-1-Bank-System-Management-master\Project-1-Bank-System-Management-master\Project 1 Bank System Management\Project 1 Bank System Management.cpp(287,1): warning C4715: 'DeleteClientByAccountNumber': not all control paths return a value
+C:\Users\zxgoo\Desktop\Project-1-Bank-System-Management-master\Project-1-Bank-System-Management-master\Project 1 Bank System Management\Project 1 Bank System Management.cpp(329,1): warning C4715: 'UpdateClientByAccountNumber': not all control paths return a value
+  Project 1 Bank System Management.vcxproj -> C:\Users\zxgoo\Desktop\Project-1-Bank-System-Management-master\Project-1-Bank-System-Management-master\x64\Debug\Project 1 Bank System Management.exe
